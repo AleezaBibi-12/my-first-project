@@ -1,4 +1,4 @@
-# Python Chatbot 🤖
+# Python Chatbot 
 
 This is a simple chatbot built using Python.
 
